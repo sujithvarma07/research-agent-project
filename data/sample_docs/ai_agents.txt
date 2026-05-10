@@ -1,0 +1,5 @@
+AI agents are systems powered by large language models that can reason, use tools, and execute tasks autonomously.
+
+Retrieval-Augmented Generation (RAG) improves response quality by retrieving relevant documents before generation.
+
+LangGraph enables stateful orchestration of multiple AI agents using graph-based workflows.
